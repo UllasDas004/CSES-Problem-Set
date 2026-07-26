@@ -34,7 +34,7 @@
 | 07 Mathematics | `0/37` | 37 | `0%` |
 | 08 String Algorithms | `0/21` | 21 | `0%` |
 | 09 Geometry | `0/16` | 16 | `0%` |
-| 10 Advanced Techniques | `0/25` | 25 | `0%` |
+| 10 Advanced Techniques | `1/25` | 25 | `4%` |
 | 11 Sliding Window Problems | `0/11` | 11 | `0%` |
 | 12 Interactive Problems | `0/6` | 6 | `0%` |
 | 13 Bitwise Operations | `0/11` | 11 | `0%` |
@@ -44,9 +44,9 @@
 | 17 Additional Problems I | `0/30` | 30 | `0%` |
 | 18 Additional Problems II | `0/30` | 30 | `0%` |
 
-📊 **Overall Progress: 49 / 400**
+📊 **Overall Progress: 50 / 400**
 
-`[█████...................................] 12.2%`
+`[█████...................................] 12.5%`
 
 > This section is auto-updated using `update_readme.py`
 
